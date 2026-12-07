@@ -5,22 +5,28 @@ updates:
     directory: /
     schedule:
       interval: weekly
-      day: monday
+      day: thursday
     open-pull-requests-limit: 10
 
     groups:
-      dotnet-runtime-packages:
+      microsoft-extensions:
         patterns:
           - "Microsoft.Extensions.*"
+
+      dotnet-system:
+        patterns:
           - "System.Diagnostics.EventLog"
           - "System.Configuration.ConfigurationManager"
-        update-types:
-          - "minor"
-          - "patch"
+
+      test-dependencies:
+        patterns:
+          - "xunit"
+          - "xunit.runner.visualstudio"
+          - "Microsoft.NET.Test.Sdk"
 
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
-      day: monday
+      day: thursday
     open-pull-requests-limit: 10
